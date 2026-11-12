@@ -10,3 +10,7 @@ npm run dev
 ```
 
 ブラウザで http://localhost:3000 を開きます。都市を変えるときは src/app/page.tsx の一覧を書き換えます。
+
+## ライセンス
+
+MIT Licenseです。詳細は [LICENSE](./LICENSE) を参照してください。
